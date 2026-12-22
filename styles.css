@@ -51,7 +51,7 @@ p{margin:0}
 
 /* stickers */
 .sticker{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--coral);color:#fff;border:2px solid var(--ink);border-radius:999px;padding:6px 13px;box-shadow:var(--shadow-sm);transform:rotate(-4deg)}
-.sticker-1{position:absolute;top:-6px;left:-8px;background:var(--coral)}
+.sticker-1{position:absolute;top:0;left:-8px;background:var(--coral)}
 .sticker-2{position:absolute;right:6%;top:2%;background:var(--mint);color:var(--ink);transform:rotate(7deg);animation:bob 6s ease-in-out infinite}
 .sticker-3{background:var(--lilac);color:var(--ink);transform:rotate(-3deg)}
 @keyframes bob{50%{transform:rotate(3deg) translateY(-6px)}}
@@ -81,7 +81,7 @@ p{margin:0}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(20px,3vw,48px);align-items:center;max-width:var(--max);margin:0 auto;padding:clamp(30px,5vw,70px) 28px clamp(20px,4vw,48px)}
-.hero-copy{position:relative}
+.hero-copy{position:relative;padding-top:30px}
 .hero-title{font-family:var(--serif);font-size:clamp(40px,5.8vw,82px);line-height:.98;letter-spacing:-.03em;margin:6px 0 18px}
 .hl{position:relative;display:inline-block}
 .hl::after{content:"";position:absolute;left:-2%;right:-2%;bottom:6%;height:32%;background:var(--butter);z-index:-1;border-radius:6px;transform:rotate(-1.4deg)}
